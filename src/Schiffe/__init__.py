@@ -11,17 +11,17 @@ PLUGINPATH = resolveFilename(SCOPE_PLUGINS, f"Extensions/{PluginLanguageDomain}/
 
 
 def localeInit():
-    bindtextdomain(PluginLanguageDomain, join(PLUGINPATH, "locale"))
+	bindtextdomain(PluginLanguageDomain, join(PLUGINPATH, "locale"))
 
 
 def _(txt):
-    t = dgettext(PluginLanguageDomain, txt)
-    if t == txt:
-        t = gettext(txt)
-    return t
+	t = dgettext(PluginLanguageDomain, txt)
+	if t == txt:
+		t = gettext(txt)
+	return t
 
 
 localeInit()
 language.addCallback(localeInit)
 
-__version__ = "7.1.0"
+__version__ = "7.1.1"
